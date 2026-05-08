@@ -1,0 +1,41 @@
+version: 1
+
+bundles:
+  - id: fast-feedback
+    includes:
+      - abstraction-police
+      - boring-solution-finder
+      - architecture-cost-accountant
+      - change-frequency-analyzer
+      - v1-v10-separator
+      - delete-30-percent
+      - operational-complexity-check
+      - product-impact-review
+
+  - id: deep-review
+    includes:
+      - abstraction-economics-review
+      - operational-realism-review
+      - framework-syndrome-review
+      - blast-radius-and-maintainability-review
+      - design-doc-stress-test
+      - principal-engineer-review-writer
+
+  - id: full-system
+    includes:
+      - router
+      - abstraction-police
+      - boring-solution-finder
+      - architecture-cost-accountant
+      - change-frequency-analyzer
+      - v1-v10-separator
+      - delete-30-percent
+      - operational-complexity-check
+      - product-impact-review
+      - abstraction-economics-review
+      - operational-realism-review
+      - framework-syndrome-review
+      - blast-radius-and-maintainability-review
+      - design-doc-stress-test
+      - principal-engineer-review-writer
+

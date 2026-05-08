@@ -1,0 +1,82 @@
+version: 1
+router_skill: router
+
+skills:
+  - id: abstraction-police
+    layer: fast-interrupt
+    path: skills/fast-interrupts/abstraction-police/SKILL.md
+    triggers: [abstraction, generic interface, speculative flexibility]
+    detectors: [abstraction-smell, framework-syndrome]
+
+  - id: boring-solution-finder
+    layer: fast-interrupt
+    path: skills/fast-interrupts/boring-solution-finder/SKILL.md
+    triggers: [elegant design, architecture discussion, reusable platform]
+    detectors: [user-would-not-notice, constraint-miss]
+
+  - id: architecture-cost-accountant
+    layer: fast-interrupt
+    path: skills/fast-interrupts/architecture-cost-accountant/SKILL.md
+    triggers: [new subsystem, orchestration layer, framework proposal]
+    detectors: [operational-tax, ownership-fog]
+
+  - id: change-frequency-analyzer
+    layer: fast-interrupt
+    path: skills/fast-interrupts/change-frequency-analyzer/SKILL.md
+    triggers: [future proofing, extensibility, plugin architecture]
+    detectors: [unearned-abstraction, speculative-flexibility]
+
+  - id: v1-v10-separator
+    layer: fast-interrupt
+    path: skills/fast-interrupts/v1-v10-separator/SKILL.md
+    triggers: [v1 design, platform roadmap, scalability planning]
+    detectors: [v1-v10-collapse, roadmap-overreach]
+
+  - id: delete-30-percent
+    layer: fast-interrupt
+    path: skills/fast-interrupts/delete-30-percent/SKILL.md
+    triggers: [complex proposal, long implementation plan, config explosion]
+    detectors: [surface-area-bloat, boilerplate-drift]
+
+  - id: operational-complexity-check
+    layer: fast-interrupt
+    path: skills/fast-interrupts/operational-complexity-check/SKILL.md
+    triggers: [service rollout, reliability concerns, runtime behavior]
+    detectors: [rollback-missing, observability-gap]
+
+  - id: product-impact-review
+    layer: fast-interrupt
+    path: skills/fast-interrupts/product-impact-review/SKILL.md
+    triggers: [technical proposal, architectural refactor, infra investment]
+    detectors: [user-would-not-notice, leverage-mismatch]
+
+  - id: abstraction-economics-review
+    layer: deep-review
+    path: skills/deep-reviews/abstraction-economics-review/SKILL.md
+    triggers: [design doc, architecture proposal, ADR]
+
+  - id: operational-realism-review
+    layer: deep-review
+    path: skills/deep-reviews/operational-realism-review/SKILL.md
+    triggers: [service design, migration plan, launch checklist]
+
+  - id: framework-syndrome-review
+    layer: deep-review
+    path: skills/deep-reviews/framework-syndrome-review/SKILL.md
+    triggers: [platform proposal, reusable engine, workflow framework]
+
+  - id: blast-radius-and-maintainability-review
+    layer: deep-review
+    path: skills/deep-reviews/blast-radius-and-maintainability-review/SKILL.md
+    triggers: [cross-team dependency, shared infrastructure, runtime coupling]
+
+  - id: design-doc-stress-test
+    layer: deep-review
+    path: skills/deep-reviews/design-doc-stress-test/SKILL.md
+    triggers: [architecture document, technical plan, implementation strategy]
+
+  - id: principal-engineer-review-writer
+    layer: deep-review
+    path: skills/deep-reviews/principal-engineer-review-writer/SKILL.md
+    triggers: [review report, architecture critique, final recommendation]
+

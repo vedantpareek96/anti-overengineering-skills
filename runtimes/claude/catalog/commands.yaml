@@ -1,0 +1,35 @@
+version: 1
+
+commands:
+  - name: anti-overengineer
+    file: commands/anti-overengineer.md
+    routes_to: abstraction-police
+
+  - name: boring-solution
+    file: commands/boring-solution.md
+    routes_to: boring-solution-finder
+
+  - name: v1-v10
+    file: commands/v1-v10.md
+    routes_to: v1-v10-separator
+
+  - name: ops-tax
+    file: commands/ops-tax.md
+    routes_to: operational-complexity-check
+
+  - name: tradeoff-card
+    file: commands/tradeoff-card.md
+    routes_to: principal-engineer-review-writer
+
+  - name: delete-30
+    file: commands/delete-30.md
+    routes_to: delete-30-percent
+
+  - name: deep-arch-review
+    file: commands/deep-arch-review.md
+    routes_to: design-doc-stress-test
+
+  - name: framework-syndrome
+    file: commands/framework-syndrome.md
+    routes_to: framework-syndrome-review
+
